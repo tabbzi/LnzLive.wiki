@@ -27,7 +27,7 @@ For example, this will tell the game to use `Resource/Palettes/cottagecore.bmp` 
 
 In LnzLive, `[Palette]` affects these colors, so long as you have loaded a palette ramp PNG of the same indexed colors, and displays in Options Menu -> View Palette.
 
-ustom palettes can be loaded from local storage, but need to be in a color ramp PNG format. **You will need to convert your BMP palette image to a PNG in the format that LnzLive expects**. You can generate this using either of these web tools:
+Custom palettes can be loaded from local storage, but need to be in a color ramp PNG format. **You will need to convert your BMP palette image to a PNG in the format that LnzLive expects**. You can generate this using either of these web tools:
 
 - [Petz Palette Converter](https://draconizations.github.io/petz-palette-converter/)
 - [Petz Paletteiare](https://tabbzi.github.io/petz-paletteiare/)
